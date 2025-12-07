@@ -1,0 +1,100 @@
+# Introduction
+The most up-to-date and detailed version of these instructions will always be on the GAMMA Discord's [#how-to-install channel](https://discord.com/channels/912320241713958912/1092852637847789699). This also goes for any install links. 
+
+## Dependencies
+- This guide only covers installing GAMMA on Windows x64
+  - [GAMMA on Linux](https://github.com/Red007Master/Red-s-Guide-on-Installing-G.A.M.M.A.-on-Linux) by Red007. There is a [Linux Support Thread](https://discord.com/channels/912320241713958912/1315449108797980762) in the Discord.
+  - [GAMMA on OSX](https://discord.com/channels/912320241713958912/976570969768476753/1113586996422643732)
+  - [GAMMA on Steam Deck](https://discord.com/channels/912320241713958912/1379221813116272712/1379223183336673400)
+- .NET Framework 3.5
+- DirectX, latest version ([get it from Microsoft](https://www.microsoft.com/en-US/download/details.aspx?id=35))
+- Visual C++ Redistributable ([get it from Microsoft](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170), pick the "[Latest supported redistributable version, X64 Architecture](https://aka.ms/vc14/vc_redist.x64.exe)")
+
+## Base requirements
+1. **[7-Zip](https://7-zip.org)**. WinRAR and Windows's default archive manager are known to cause issues when extracting large .7z files. Use 7-Zip for all file extraction when installing GAMMA.
+2. **At least 150GB free disk space** for all install files, Anomaly, and the modpack. You must have at least this much space to start and finish the installation process before you think about "trimming" the install size.
+3. **Anomaly and GAMMA folders in antivirus exclusions**. Due to its folder virtualization system, MO2 is frequently blocked by antivirus. Put these folders in antivirus exceptions before you start extracting or downloading anything.
+	- Certain antivirus programs are known to block the launcher downloads. If you have one of them, you will need to disable them completely while the GAMMA Launcher is installing. You can re-enable them afterwards.
+	- These include: Norton, Avast, AVG, Malwarebytes
+	- Bitdefender tends to block MO2 as well as all the Anomaly executables. All of these .exe files must be individually excluded from Advanced Threat Defense.
+5. Clean, unmodified install of **Anomaly 1.5.3**. GAMMA will not work on older versions of Anomaly.
+
+## Preparation
+1. Download key installation files:
+	1. Anomaly 1.5.3 file
+	- [Moddb direct download](https://www.moddb.com/mods/stalker-anomaly/downloads/stalker-anomaly-153)
+	- There is an official torrent magnet link in the Mod Description of Anomaly's moddb page
+	2. GAMMA RC3 file, this contains key files for the GAMMA modpack including Mod Organizer 2. Pick only **one** mirror link, they all go to the same file.
+	- [Gofile](https://gofile.io/d/Y8NnGS)
+	- [Mediafire](https://www.mediafire.com/file_premium/xgldcs2qbzpcz20/GAMMA_RC3.7z/file)
+2. Create a GAMMA and an Anomaly folder. These must be:
+	- Two **different** folders, not inside each other
+	- Not in any restricted location e.g. in your Users folder (this includes Documents), Desktop, OneDrive, Program Files, etc.
+	-  On the **same drive**
+	-  Not on an external hard drive (not recommended)
+3. Make sure your GAMMA and Anomaly folders are **in antivirus exclusions**.
+
+<details>
+	<summary>Verifying downloaded files</summary>
+
+SHA256 checksums for the downloaded files are as follows. Open a Powershell window in the directory where these files are, run `CertUtil -hashfile "filename" SHA256`, and make sure the hash exactly matches the provided checksum.
+	
+| File | SHA256 checksum |
+| --- | ---|
+| Anomaly-1.5.3-Full.2.7z | `E564D9110E673EACFA5604B0837F6E6208EAE4CD46CD5682326ED59F931527AE` |
+| GAMMA RC3.7z | `3A9E26968A230F3A3185108D1ED338AF1501995A68BB09EC04809F2E2C14DA17` |
+| G.A.M.M.A._Launcher_v8.3.7z | `E617BA1C4A359DF8B7EDCC0FEC4BF1EBD06F06F23018F7308981496BCA3C140C` |
+	
+*Last updated 2025-12-06 15:32.*
+</details>
+
+## Installation
+
+1. Extract the contents of the Anomaly 1.5.3 file to your Anomaly folder.
+	1. Run Anomaly 1.5.3 until you are at the main menu, then exit out of the game.
+2. Extract the contents of the GAMMA RC3 file to your Anomaly folder.
+3. Go to `your GAMMA folder/.Grok's Modpack Installer`, run the `G.A.M.M.A. Launcher.exe` program.
+4. Click "First Install Initialization". You only have to do this *once*.
+	1. When asked what game to manage, select your Anomaly folder (the one that contains `AnomalyLauncher.exe`).
+	2. Quit out of Mod Organizer afterwards.
+5. Leave all GAMMA Launcher options on default, and click "Install / Update GAMMA".
+6. Once the green launcher window displays the "Installation finished" message, click the Play button to launch Mod Organizer 2, then click the "Run" button in MO2 to actually launch GAMMA.
+
+Always run Anomaly through MO2, otherwise you will not load the mods needed for GAMMA to run. We suggest picking "Anomaly (DX11)" in the dropdown in MO2, to run that version of Anomaly directly.
+
+### Updating the GAMMA Launcher
+
+The GAMMA launcher does not auto-update. To update it manually:
+- Get the GAMMA Launcher update file:
+    - Launcher v8.3 [on Mediafire](https://www.mediafire.com/file_premium/ds1qn3d93ccljv7/G.A.M.M.A._Launcher_v8.3.7z/file)
+- Extract its contents to your `GAMMA/.Grok's Modpack Installer` folder, overwriting when asked
+
+## Troubleshooting
+
+### Less than the expected number of mods
+- Make sure you have Anomaly and GAMMA in antivirus exclusions
+- Temporarily disable antivirus for the duration of install
+- Make sure you have the most up-to-date version of the GAMMA Launcher
+- Open GAMMA Launcher and click 'Install / Update GAMMA' again
+
+### Playing on different DX versions
+- DX11 has the best mod compatibility and looks the best. We always recommend running DX11 if your PC can handle it.
+- DX10 is broken, do not run it
+- DX8 and 9 have worse compatibility and visuals, but have better performance. If you want to play GAMMA on DX8 or DX9, you must get and use [the DX8/9 modlist](https://github.com/veerserif/gamma-dx8-and-dx9).
+
+### I have metered internet, how much will I be downloading?
+Sizes are approximate to the nearest GB.
+
+| File(s) | Download size | Installed size |
+| ---------| --- | --- |
+| Anomaly 1.5.3 | 9 GB | 16 GB |
+| GAMMA RC3 | 11 GB | 25.5 GB |
+| GAMMA mods via launcher | 21 GB | 60 GB |
+
+The total installed size of GAMMA (not including Anomaly) is around 110 GB, including downloaded files, Git-pulled files, and so on. 
+
+### How can I save hard drive space after I install GAMMA?
+
+Deleting the original install archives can save some space, about 20 GB. You can also delete all mods in the "GAMMA Disabled (do not activate)" and End of List categories in Mod Organizer 2.
+
+You should only delete the archives in `GAMMA/downloads` ***at your own risk***. If you ever need to repair the modpack, update GAMMA, or reinstall it, you will be forced to redownload ALL of those files, and the process will fail if you don't have enough space for them.
