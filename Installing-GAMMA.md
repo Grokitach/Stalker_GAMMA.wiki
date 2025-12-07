@@ -54,6 +54,7 @@ SHA256 checksums for the downloaded files are as follows. Open a Powershell wind
 	1. Run Anomaly 1.5.3 until you are at the main menu, then exit out of the game.
 2. Extract the contents of the GAMMA RC3 file to your Anomaly folder.
 3. Go to `your GAMMA folder/.Grok's Modpack Installer`, run the `G.A.M.M.A. Launcher.exe` program.
+	1. Make sure the GAMMA Launcher is up-to-date. If it is outdated, update it following the instructions on this page.
 4. Click "First Install Initialization". You only have to do this *once*.
 	1. When asked what game to manage, select your Anomaly folder (the one that contains `AnomalyLauncher.exe`).
 	2. Quit out of Mod Organizer afterwards.
