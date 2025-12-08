@@ -125,6 +125,10 @@ Deleting the original install archives can save some space, about 20 GB. You can
 
 You should only delete the archives in `GAMMA/downloads` ***at your own risk***. If you ever need to repair the modpack, update GAMMA, or reinstall it, you will be forced to redownload ALL of those files, and the process will fail if you don't have enough space for them.
 
+# Uninstalling GAMMA
+
+To uninstall GAMMA and Anomaly, just **delete the GAMMA and Anomaly folders**. Neither game saves anything outside of their folders.
+
 # Support GAMMA
 
 You can support GAMMA by making donations through PayPal: https://www.paypal.com/paypalme/GrokitachGAMMA
