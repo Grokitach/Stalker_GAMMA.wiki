@@ -77,18 +77,17 @@ SHA256 checksums for the downloaded files are as follows. Open a Powershell wind
 # Installation
 
 1. Extract the contents of the Anomaly 1.5.3 archive to your _Anomaly folder_.
-2. Doube click `AnomalyLauncher.exe` and run Anomaly 1.5.3 until you are at the main menu, then exit out of the game.
+2. Run `AnomalyLauncher.exe` and click Play until you are at the main menu, then exit out of the game.
 3. Extract the contents of the GAMMA RC3 archive to your _GAMMA folder_.
 4. In your _GAMMA folder_, open the `.Grok's Modpack Installer` folder and run the `G.A.M.M.A. Launcher.exe` program.
 > Make sure the GAMMA Launcher says v8.3 in the top left part of the window. If not then follow the steps in the `Update the GAMMA Launcher` section below.
-
 5. Click "First Install Initialization". You only have to do this *once*.
-6. When asked what game to manage, select your Anomaly folder (the one that contains `AnomalyLauncher.exe`).
-7. Close the Mod Organizer window.
+6. When Mod Organizer asks you what game to manage, select your Anomaly folder (the one that contains `AnomalyLauncher.exe`). Close the Mod Organizer window.
 8. Leave all GAMMA Launcher options on default, and click "Install / Update GAMMA".
 9. Once the green launcher window displays the "Installation finished" message, click the Play button to launch Mod Organizer 2.
-10. In Mod Organizer 2, pick "Anomaly (DX11)" in the top right corner dropdown menu then click the "Run" button to launch GAMMA.
-11. A shortcut to both the GAMMA Launcher and ModOrganizer 2 are on your desktop for your convenience. Use those to run the game or the launcher.
+10. In Mod Organizer 2, pick "Anomaly (DX11)" in the top right corner dropdown menu, then click the "Run" button to launch GAMMA.
+
+The GAMMA Launcher creates a shortcut to both the GAMMA Launcher and Mod Organizer 2 on your desktop. You can use these to run the game or the launcher.
 
 ### Updating the GAMMA Launcher
 
