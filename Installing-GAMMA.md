@@ -1,7 +1,7 @@
 # Introduction
 The most up-to-date and detailed version of these instructions will always be on the GAMMA Discord's [#how-to-install channel](https://discord.com/channels/912320241713958912/1092852637847789699). This also goes for any install links. 
 
-## Dependencies
+# Dependencies
 - This guide only covers installing GAMMA on Windows x64
   - [GAMMA on Linux](https://github.com/Red007Master/Red-s-Guide-on-Installing-G.A.M.M.A.-on-Linux) by Red007. There is a [Linux Support Thread](https://discord.com/channels/912320241713958912/1315449108797980762) in the Discord.
   - [GAMMA on OSX](https://discord.com/channels/912320241713958912/976570969768476753/1113586996422643732)
@@ -10,12 +10,12 @@ The most up-to-date and detailed version of these instructions will always be on
 - DirectX, latest version ([get it from Microsoft](https://www.microsoft.com/en-US/download/details.aspx?id=35))
 - Visual C++ Redistributable ([get it from Microsoft](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170), pick the "[Latest supported redistributable version, X64 Architecture](https://aka.ms/vc14/vc_redist.x64.exe)")
 
-## Base requirements
+# Base requirements
 1. **[7-Zip](https://7-zip.org)**. WinRAR and Windows's default archive manager are known to cause issues when extracting large .7z files. Use 7-Zip for all file extraction when installing GAMMA.
 2. **At least 150GB free disk space** for all install files, Anomaly, and the modpack. You must have at least this much space to start and finish the installation process before you think about "trimming" the install size.
 
 
-## Preparation
+# Preparation
 1. Download key installation files:
 
 <details>
@@ -73,7 +73,7 @@ SHA256 checksums for the downloaded files are as follows. Open a Powershell wind
 *Last updated 2025-12-06 15:32.*
 </details>
 
-## Installation
+# Installation
 
 1. Extract the contents of the Anomaly 1.5.3 archive to your _Anomaly folder_.
 2. Doube click `AnomalyLauncher.exe` and run Anomaly 1.5.3 until you are at the main menu, then exit out of the game.
@@ -91,12 +91,11 @@ SHA256 checksums for the downloaded files are as follows. Open a Powershell wind
 
 ### Updating the GAMMA Launcher
 
-The GAMMA launcher does not auto-update. To update it manually:
-- Get the GAMMA Launcher update file:
-    - Launcher v8.3 [on Mediafire](https://www.mediafire.com/file_premium/ds1qn3d93ccljv7/G.A.M.M.A._Launcher_v8.3.7z/file)
+If your GAMMA launcher is not up-to-date, you need to update it manually:
+- Get the GAMMA Launcher v8.3 [on Mediafire](https://www.mediafire.com/file_premium/ds1qn3d93ccljv7/G.A.M.M.A._Launcher_v8.3.7z/file)
 - Extract its contents to your `GAMMA/.Grok's Modpack Installer` folder, overwriting when asked
 
-## Troubleshooting
+# Troubleshooting
 
 ### Less than the expected number of mods
 - Make sure you have Anomaly and GAMMA in antivirus exclusions
@@ -126,6 +125,6 @@ Deleting the original install archives can save some space, about 20 GB. You can
 
 You should only delete the archives in `GAMMA/downloads` ***at your own risk***. If you ever need to repair the modpack, update GAMMA, or reinstall it, you will be forced to redownload ALL of those files, and the process will fail if you don't have enough space for them.
 
-### Support GAMMA
+# Support GAMMA
 
 You can support GAMMA by making donations through PayPal: https://www.paypal.com/paypalme/GrokitachGAMMA
