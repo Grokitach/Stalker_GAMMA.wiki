@@ -25,7 +25,7 @@ This contains the Anomaly game files, which is a standalone fan-made STALKER gam
 
 | Mirror | Download Link |
 | --- | ---|
-| Official Torrent download | [test](magnet:?xt=urn:btih:205676f90498f2be3900a3eb0d29b9f50a591fa1&dn=Anomaly-1.5.3-Full.7z&tr=udp://bt2.archive.org:6969/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://bt1.archive.org:6969/announce&tr=udp://tracker.torrent.eu.org:451/announce) |
+| Official Torrent download | [Magnet Link](https://tinyurl.com/StalkerAnomalyTorrent) |
 | Moddb direct download | https://www.moddb.com/mods/stalker-anomaly/downloads/stalker-anomaly-153 |
 
 </details>
