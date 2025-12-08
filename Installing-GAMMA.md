@@ -42,11 +42,11 @@ This contains all the key files for the GAMMA modpack including Mod Organizer 2.
 
 </details>
 
-2. Create a GAMMA and an Anomaly folder. These must be:
+2. Create a _GAMMA folder_ and an _Anomaly folder_. These must be:
 	- Two **different** folders, not inside each other
 	- Not in any restricted location e.g. in your Users folder (this includes Documents), Desktop, OneDrive, Program Files, etc.
-	-  On the **same drive**
-	-  Not on an external hard drive (connected to a USB port)
+	- On the **same drive**
+	- Not on an external hard drive (connected to a USB port)
 
 For instance the _GAMMA folder_ `F:/STALKER GAMMA/GAMMA` and the _Anomaly folder_ `F:/STALKER GAMMA/Anomaly`
 
