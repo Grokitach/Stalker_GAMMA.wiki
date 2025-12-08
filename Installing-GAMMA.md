@@ -1,7 +1,7 @@
 # Introduction
 The most up-to-date and detailed version of these instructions will always be on the GAMMA Discord's [#how-to-install channel](https://discord.com/channels/912320241713958912/1092852637847789699). This also goes for any install links. 
 
-# Dependencies
+### Dependencies
 - This guide only covers installing GAMMA on Windows x64
   - [GAMMA on Linux](https://github.com/Red007Master/Red-s-Guide-on-Installing-G.A.M.M.A.-on-Linux) by Red007. There is a [Linux Support Thread](https://discord.com/channels/912320241713958912/1315449108797980762) in the Discord.
   - [GAMMA on OSX](https://discord.com/channels/912320241713958912/976570969768476753/1113586996422643732)
@@ -10,7 +10,7 @@ The most up-to-date and detailed version of these instructions will always be on
 - DirectX, latest version ([get it from Microsoft](https://www.microsoft.com/en-US/download/details.aspx?id=35))
 - Visual C++ Redistributable ([get it from Microsoft](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170), pick the "[Latest supported redistributable version, X64 Architecture](https://aka.ms/vc14/vc_redist.x64.exe)")
 
-# Base requirements
+### Base requirements
 1. **[7-Zip](https://7-zip.org)**. WinRAR and Windows's default archive manager are known to cause issues when extracting large .7z files. Use 7-Zip for all file extraction when installing GAMMA.
 2. **At least 150GB free disk space** for all install files, Anomaly, and the modpack. You must have at least this much space to start and finish the installation process before you think about "trimming" the install size.
 
