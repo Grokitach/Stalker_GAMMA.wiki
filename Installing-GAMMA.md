@@ -54,9 +54,9 @@ For instance the _GAMMA folder_ `F:/STALKER GAMMA/GAMMA` and the _Anomaly folder
 
 3. Make sure the _GAMMA folder_ and _Anomaly folder_ are **in antivirus exclusions**.
 > Due to its folder virtualization system, MO2 is frequently blocked by antivirus. Put these folders in antivirus exceptions before you start extracting or downloading anything.
-	- Certain antivirus programs are known to block the launcher downloads. If you have one of them, you will need to disable them completely while the GAMMA Launcher is installing. You can re-enable them afterwards.
-	- These include: Norton, Avast, AVG, Malwarebytes
-	- Bitdefender tends to block MO2 as well as all the Anomaly executables. All of these .exe files must be individually excluded from Advanced Threat Defense.
+>	- Certain antivirus programs are known to block the launcher downloads. If you have one of them, you will need to disable them completely while the GAMMA Launcher is installing. You can re-enable them afterwards.
+>	- These include: Norton, Avast, AVG, Malwarebytes
+>	- Bitdefender tends to block MO2 as well as all the Anomaly executables. All of these .exe files must be individually excluded from Advanced Threat Defense.
 
 
 
