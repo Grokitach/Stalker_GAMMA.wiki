@@ -1,11 +1,12 @@
 # Introduction
 The most up-to-date and detailed version of these instructions will always be on the GAMMA Discord's [#how-to-install channel](https://discord.com/channels/912320241713958912/1092852637847789699). This also goes for any install links. 
 
+This guide only covers installing GAMMA on Windows x64. For other OSes:
+- [GAMMA on Linux](https://github.com/Red007Master/Red-s-Guide-on-Installing-G.A.M.M.A.-on-Linux) by Red007. There is a [Linux Support Thread](https://discord.com/channels/912320241713958912/1315449108797980762) in the Discord.
+- [GAMMA on OSX](https://discord.com/channels/912320241713958912/976570969768476753/1113586996422643732)
+- [GAMMA on Steam Deck](https://discord.com/channels/912320241713958912/1379221813116272712/1379223183336673400)
+
 ### Dependencies
-- This guide only covers installing GAMMA on Windows x64
-  - [GAMMA on Linux](https://github.com/Red007Master/Red-s-Guide-on-Installing-G.A.M.M.A.-on-Linux) by Red007. There is a [Linux Support Thread](https://discord.com/channels/912320241713958912/1315449108797980762) in the Discord.
-  - [GAMMA on OSX](https://discord.com/channels/912320241713958912/976570969768476753/1113586996422643732)
-  - [GAMMA on Steam Deck](https://discord.com/channels/912320241713958912/1379221813116272712/1379223183336673400)
 - .NET Framework 3.5,([get it from Microsoft](https://www.microsoft.com/en-us/download/details.aspx?id=21))
 - DirectX, latest version ([get it from Microsoft](https://www.microsoft.com/en-US/download/details.aspx?id=35))
 - Visual C++ Redistributable ([get it from Microsoft](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170), pick the "[Latest supported redistributable version, X64 Architecture](https://aka.ms/vc14/vc_redist.x64.exe)")
