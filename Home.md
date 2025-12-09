@@ -1,5 +1,6 @@
 
-<img width="1162" height="637" alt="image" src="https://github.com/user-attachments/assets/97954320-dacb-44bf-8528-533e1ad98986" />
+<img width="800" height="439" alt="image" src="https://github.com/user-attachments/assets/e2762050-0292-4a9e-bd79-fdcc3f1081b0" />
+
 
 
 Welcome to the official STALKER GAMMA wiki!
