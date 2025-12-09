@@ -8,7 +8,7 @@ This does _not_ cover performance issues.
 
 Short version: keep an eye on the [announcements channel in Discord](https://discord.com/channels/912320241713958912/912827116427554877) and do whatever it says in the update announcement message.
 
-If you aren't prepared to redo your settings, modlist and potentially start all-new playthroughs, **don't update**.
+If you aren't prepared to redo your settings, modlist and potentially start all-new playthroughs, **don't update**. If applicable, [read the section on making backups](#backups).
 
 ### Major version update
 Major version updates are generally announced in the Announcements channel in Discord, and come with a version number change. 
