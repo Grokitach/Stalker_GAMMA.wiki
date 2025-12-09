@@ -41,6 +41,8 @@ Due to the way moddb handles addons for mods, it is impossible to roll back an u
 
 ## Backups
 
+Every time you click "Install / Update GAMMA" in the GAMMA Launcher, your modlist, settings, and mod settings will reset. This is *on purpose*, as it helps repair broken installs. Remember to make backups before clicking that button.
+
 To back up your **Anomaly settings**, back up the file `Anomaly/appdata/user.ltx`.
 
 To back up your **saves**, simply back up `Anomaly/appdata/savedgames`. To transfer them to a new install of Anomaly, put your saves back in that folder (create the `savedgames` folder if it does not exist).
