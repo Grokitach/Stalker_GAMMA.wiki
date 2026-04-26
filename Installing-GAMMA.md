@@ -92,7 +92,7 @@ The GAMMA Launcher creates a shortcut to both the GAMMA Launcher and Mod Organiz
 ### Updating the GAMMA Launcher
 
 If your GAMMA launcher is not up-to-date, you need to update it manually:
-- Get the GAMMA Launcher v8.3 [on Mediafire](https://www.mediafire.com/file_premium/ds1qn3d93ccljv7/G.A.M.M.A._Launcher_v8.3.7z/file)
+- Get the GAMMA Launcher v8.4 [on Mediafire](https://www.mediafire.com/file_premium/wa6a1yigmtlh55a/G.A.M.M.A._Launcher_v8.4.7z/file)
 - Extract its contents to your `GAMMA/.Grok's Modpack Installer` folder, overwriting when asked
 
 # Troubleshooting
