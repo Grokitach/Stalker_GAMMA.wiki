@@ -69,7 +69,7 @@ SHA256 checksums for the downloaded files are as follows. Open a Powershell wind
 | File | SHA256 checksum |
 | --- | ---|
 | Anomaly-1.5.3-Full.2.7z | `E564D9110E673EACFA5604B0837F6E6208EAE4CD46CD5682326ED59F931527AE` |
-| GAMMA RC3.7z | `3A9E26968A230F3A3185108D1ED338AF1501995A68BB09EC04809F2E2C14DA17` |
+| GAMMA RC3.7z | `2ceda1782b0b7737747c16974f1fe014bc1915caf1b08a1cba71e7950485192d` |
 	
 *Last updated 2025-12-06 15:32.*
 </details>
