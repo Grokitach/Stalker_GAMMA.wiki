@@ -40,6 +40,7 @@ This contains all the key files for the GAMMA modpack including Mod Organizer 2.
 | --- | ---|
 | Gofile | https://gofile.io/d/Y8NnGS |
 | Mediafire | https://www.mediafire.com/file_premium/xgldcs2qbzpcz20/GAMMA_RC3.7z/file |
+| Mega | https://mega.nz/folder/xeUC3TJa#D2tWBrPrKi64Kq_S4CCYrg |
 
 </details>
 
