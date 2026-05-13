@@ -80,7 +80,7 @@ SHA256 checksums for the downloaded files are as follows. Open a Powershell wind
 2. Run `AnomalyLauncher.exe` and click Play until you are at the main menu, then exit out of the game.
 3. Extract the contents of the GAMMA RC3 archive to your _GAMMA folder_.
 4. In your _GAMMA folder_, open the `.Grok's Modpack Installer` folder and run the `G.A.M.M.A. Launcher.exe` program.
-> Make sure the GAMMA Launcher says v8.5 in the top left part of the window. If not then follow the steps in the `Update the GAMMA Launcher` section below.
+> Make sure the GAMMA Launcher says v8.6 in the top left part of the window. If not then follow the steps in the `Update the GAMMA Launcher` section below.
 5. Click "First Install Initialization". You only have to do this *once*.
 6. When Mod Organizer asks you what game to manage, select your Anomaly folder (the one that contains `AnomalyLauncher.exe`). Close the Mod Organizer window.
 8. Leave all GAMMA Launcher options on default, and click "Install / Update GAMMA".
@@ -92,7 +92,7 @@ The GAMMA Launcher creates a shortcut to both the GAMMA Launcher and Mod Organiz
 ### Updating the GAMMA Launcher
 
 If your GAMMA launcher is not up-to-date, you need to update it manually:
-- Get the GAMMA Launcher v8.5 [on Mediafire](https://www.mediafire.com/file_premium/yarj0ok1q0pl7j1/G.A.M.M.A._Launcher_v8.5.7z/file)
+- Get the GAMMA Launcher v8.6 [on Mediafire](https://www.mediafire.com/file_premium/j0utbeejnxcdku7/G.A.M.M.A._Launcher_v8.6.7z/file)
 - Extract its contents to your `GAMMA/.Grok's Modpack Installer` folder, overwriting when asked
 
 # Troubleshooting
