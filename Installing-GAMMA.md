@@ -13,7 +13,7 @@ This guide only covers installing GAMMA on Windows x64. For other OSes:
 
 ### Base requirements
 1. **[7-Zip](https://7-zip.org)**. WinRAR and Windows's default archive manager are known to cause issues when extracting large .7z files. Use 7-Zip for all file extraction when installing GAMMA.
-2. **At least 150GB free disk space** for all install files, Anomaly, and the modpack. You must have at least this much space to start and finish the installation process before you think about "trimming" the install size.
+2. **At least 150GB free disk space** for all install files, Anomaly, and the modpack. You must have at least this much space to start and finish the installation process before you think about "trimming" the install size. Ideally you would have about 175-200GB free to minimize the chance of errors.
 
 
 # Preparation
@@ -113,13 +113,13 @@ If your GAMMA launcher is not up-to-date, you need to update it manually:
 ### I have metered internet, how much will I be downloading?
 Sizes are approximate to the nearest GB.
 
-| File(s) | Download size | Installed size |
+| File(s) | Download size | Installed/Extracted size |
 | ---------| --- | --- |
 | Anomaly 1.5.3 | 9 GB | 16 GB |
-| GAMMA RC3 | 11 GB | 25.5 GB |
-| GAMMA mods via launcher | 21 GB | 60 GB |
+| GAMMA RC3 | 11 GB | 27 GB |
+| GAMMA mods via launcher | 27 GB | 76 GB |
 
-The total installed size of GAMMA (not including Anomaly) is around 110 GB, including downloaded files, Git-pulled files, and so on. 
+The total installed size of GAMMA (not including Anomaly) is around 130 GB, including downloaded files, Git-pulled files, and so on. This comes from the 27GB installed size for GAMMA RC3, the 27GB of downloaded mod files, and then 76GB for the installed mods.
 
 ### How can I save hard drive space after I install GAMMA?
 
